@@ -4,14 +4,16 @@ A curated list of field sales, sales force automation (SFA), beat planning and r
 
 Grouped by **how you pay and who owns the system**, because for a field team that decision matters more than any single feature.
 
-> **Disclosure:** this list is maintained by the makers of Beatplan (listed under "Buy once, own the source"). Every other entry is independent. Corrections and additions are welcome by pull request.
+> **Disclosure:** this list is maintained by the makers of Beatplan (listed under "Agriculture and ag retail" and "Buy once, own the source"). Every other entry is independent. Corrections and additions are welcome by pull request.
 
 ## Contents
 
 - [How to choose](#how-to-choose)
 - [Subscription SaaS: door-to-door and territory sales](#subscription-saas-door-to-door-and-territory-sales)
 - [Subscription SaaS: CPG / FMCG distribution and retail execution](#subscription-saas-cpg--fmcg-distribution-and-retail-execution)
+- [Agriculture and ag retail](#agriculture-and-ag-retail)
 - [CRM add-ons with field features](#crm-add-ons-with-field-features)
+- [Connectors for AI assistants](#connectors-for-ai-assistants)
 - [Buy once, own the source](#buy-once-own-the-source)
 - [Open source building blocks](#open-source-building-blocks)
 - [Building your own](#building-your-own)
@@ -24,7 +26,9 @@ Grouped by **how you pay and who owns the system**, because for a field team tha
 |---|---|
 | Route planning and lead tracking for door-to-door or territory reps | Door-to-door and territory sales |
 | Beat plans, dealer orders, collections and retail audits for a distributor | CPG / FMCG distribution |
+| Grower and dealer visits for a seed, fertilizer or crop protection company, ag retailer or co-op | Agriculture and ag retail |
 | Field features inside a CRM you already pay for | CRM add-ons |
+| To plan or check rep visits from inside ChatGPT or Claude | Connectors for AI assistants |
 | To own the system, avoid per-user fees, or resell it to clients | Buy once, own the source |
 | A free base and an in-house developer | Open source building blocks |
 
@@ -50,15 +54,29 @@ Questions worth asking any vendor: Does it work **offline**? Can reps **check in
 - [Unolo](https://unolo.com) - Field force management, attendance and beat plans. Subscription.
 - [Delta Sales App](https://deltasalesapp.com) - Sales force automation for field employees. Subscription.
 
+## Agriculture and ag retail
+
+Field sales for agri-input companies, ag retailers and farm supply co-ops, where reps and agronomists visit growers and the dealers behind them.
+
+- [AgVend](https://www.agvend.com) - Grower portal, CRM and digital commerce for ag retailers. Subscription.
+- [Beatplan](https://beatplan.app) - Field sales system built inside a fertilizer distributor: weekly visit plans per rep, GPS- and photo-verified visits, a dealer and grower directory with crops and acres by season, dealer orders, collections and targets. Hosted, US$1,490 a month flat for up to 25 reps, 7 days free; also sold once as source code. *(Maintainer's product.)*
+
 ## CRM add-ons with field features
 
 - [Salesforce Maps](https://www.salesforce.com/sales/maps/) - Territory planning and routing inside Salesforce. Add-on licence.
 - [Zoho CRM](https://www.zoho.com/crm/) - CRM with mobile check-ins and territory management. Per-user subscription.
 - [Vtiger Field Sales](https://www.vtiger.com) - Beat plans and visit tracking within Vtiger CRM. Subscription.
 
+## Connectors for AI assistants
+
+MCP connectors that let an AI assistant work with field sales data.
+
+- [Badger Maps for Claude](https://claude.ai/directory) - Route planning data in Claude for existing Badger Maps accounts.
+- [Beatplan for Claude](https://claude.ai/directory/beatplan) - Plans a week of visits from a pasted customer list and puts it on each rep's phone with a GPS check-in and a manager view; no account, free for 7 days. *(Maintainer's product.)*
+
 ## Buy once, own the source
 
-- [Beatplan field sales app](https://beatplan.app) - Complete field sales and fleet system for distributors: day/beat plans, GPS-verified dealer visits with photos, collections against targets, dealer orders through dispatch, company car odometer and expenses, director dashboards. Expo (iPhone, Android, web, offline queueing) + Supabase. One-time licence from $2,900. Commercial and white-label agency licences available. Setup guide written for AI coding assistants (Claude Code, Codex). [Live demo](https://beatplan-demo.netlify.app). *(Maintainer's product.)*
+- [Beatplan field sales app](https://beatplan.app) - Complete field sales and fleet system for distributors: day/beat plans, GPS-verified dealer visits with photos, collections against targets, dealer orders through dispatch, company car odometer and expenses, director dashboards. Expo (iPhone, Android, web, offline queueing) + Supabase. One-time licence from $2,900, or hosted at US$1,490 a month for up to 25 reps. Commercial and white-label agency licences available. Setup guide written for AI coding assistants (Claude Code, Codex). [Live demo](https://demo.beatplan.app). *(Maintainer's product.)*
 
 ## Open source building blocks
 
